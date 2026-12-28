@@ -1,11 +1,14 @@
 {
   "versionCode": 2,
   "versionName": "1.1",
-  "downloadUrl": "https://PLACEHOLDER",
-  "sha256": "PLACEHOLDER",
-  "fileSize": 0,
+  "downloadUrl": "https://github.com/nurmuhs/crispstatus-updates/releases/download/v1.1/app-release-1.1-splash-fix.apk",
+  "sha256": "d94aeb957017b4ceb956306c8ce995c4bc9b8e0f1486b61fb8bd2bf5729c6d1b",
+  "fileSize": 26699191,
   "releaseNotes": [
-    "Performance improvements",
-    "Bug fixes"
+    "Fixed splash screen and User Agreement flicker.",
+    "Improved preference loading synchronization.",
+    "Improved backup and restore reliability.",
+    "Updated application security and release configuration.",
+    "Compatible with Android 7.0 or newer and ARM64 devices."
   ]
 }
